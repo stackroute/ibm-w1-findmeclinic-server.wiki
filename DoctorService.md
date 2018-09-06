@@ -1,6 +1,5 @@
 # DoctorService
 
-Doctor Service allows the Doctor to register themselves into the application to make use of it.
 
 The Doctors can schedule their timings so that the patients can select the slots to book their appointment with the Doctor.
 
